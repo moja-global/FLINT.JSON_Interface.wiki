@@ -89,6 +89,7 @@ The v1 app can be found at [GitHub Releases](https://github.com/moja-global/GSoC
 - The proposal which I used to apply for GSoC'20 can be found [here](https://docs.google.com/document/d/1XDxbOwVxCFk6oroJsGssB_MFXRYKdKhInRqidhtlw1w/edit?usp=sharing)!
 - The schedule of deliverables can be found [here](https://docs.google.com/document/d/1dZtNWXXPdBDz9AmA5wtka65AybBUs5isruUsA_aRiOs/edit?usp=sharing).
 - GSoC'20 day wise logs can be found [here](https://docs.google.com/document/d/1WWS5xFrP-TWe105JzuaVNyw-EsukD1AmRfgSnpNd9r8/edit?usp=sharing).
+- My [LinkedIn](https://www.linkedin.com/in/abhi211199) profile!
 
 ## My Experience with moja global
 So, it may be the most emotional part of the document. It has been almost six months working with the moja global community, particularly with @Guy and @Max, and I can firmly say that, the past six months has been a memorable and enchanting experience as a software developer. Had it been that I was not working with the project or moja global to be specific, I would have never mastered ElectronJS or wouldn't have thought of working with ReactJS, also working with an open source project made me a good programmer as it brings in an added responsibility to write quality code, so as future developers can scale up the project with great ease.
