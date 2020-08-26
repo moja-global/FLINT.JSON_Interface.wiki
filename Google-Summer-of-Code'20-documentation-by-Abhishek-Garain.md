@@ -17,6 +17,11 @@ The `FLINT JSON Editor` is a platform-independent desktop app built on [`Electro
 ```
 The document discusses about the features which were implemented during my coding period for GSoC'20. 
 ```
+## [Demonstration Video](https://www.youtube.com/watch?v=0a3KSxyFuWg)
+To easily explain the features and help you connect with the project, I have prepared a video demonstration explaining the features in a simplistic manner!
+
+[![](https://img.youtube.com/vi/0a3KSxyFuWg/0.jpg)](https://www.youtube.com/watch?v=0a3KSxyFuWg "")
+
 ## Features and Pull Requests
 
 A list of the Pull Requests made during the coding period can be found [here](https://github.com/moja-global/GSoC.FLINT.JSON_Interface/issues?q=label%3Agsoc20+).
@@ -37,6 +42,7 @@ A list of the Pull Requests made during the coding period can be found [here](ht
 <img src="https://abhi-blogs.web.app/images/gsoc20/final5.png" />
 </p>
 
+Also, a feature has been included, where user can simply open the project, after creating the project in the **Create Project** tab.
 
 - **Open Files** : The `Open Files` feature is used to open multiple files selected by user, which may or may not belong to the same project. 
 
@@ -64,6 +70,13 @@ A demo of the form like editor can be found [here](https://gsoc-abhi-147d7.web.a
 <img src="https://user-images.githubusercontent.com/36303692/89734670-27b18780-da7b-11ea-8878-cae20ff4b859.png" />
 </p>
    
+- **Other Features** : 
+  - **Home Button** : The **Home** button helps users to navigate to the landing page from any particular location.(An accelerator for `Ctrl+Home` has also been registered for the functionality)
+
+    <p align="center">
+<img src="https://abhi-blogs.web.app/images/gsoc20/final13.png" />
+</p>
+
 ## Issues 
 - [#1](https://github.com/moja-global/GSoC.FLINT.JSON_Interface/issues/1) was opened to discuss the workflow, designs and wireframes for the app.
 - [#14](https://github.com/moja-global/GSoC.FLINT.JSON_Interface/issues/14) was opened to discuss the overall layout of JSON files and to understand the intricate features of some `keys` in JSON files.
